@@ -1,0 +1,8 @@
+[gd_scene load_steps=2 format=3 uid="uid://bsoh06ke5r264"]
+
+[ext_resource type="PackedScene" uid="uid://cm1ap6iak6y8l" path="res://enemy.tscn" id="1_wtcfe"]
+
+[node name="Node2D" type="Node2D"]
+
+[node name="Enemy" parent="." instance=ExtResource("1_wtcfe")]
+position = Vector2(14, -14)
